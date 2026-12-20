@@ -1,0 +1,28 @@
+{
+  "rezolve-cover": "/tmp/folio-review/guide-01.png",
+  "rezolve-colour": "/tmp/folio-review/guide-04.png",
+  "rezolve-type": "/tmp/folio-review/guide-06.png",
+  "rezolve-system": "/tmp/folio-review/guide-10.png",
+  "rezolve-logo": "/tmp/folio-review/guide-11.png",
+  "rezolve-mark": "/tmp/folio-review/guide-16.png",
+  "anyvan-cover": "/Volumes/MILT/_Companies/van/Van-Wrap/AnyVan-Wrap-Final.jpg",
+  "anyvan-concept": "/Volumes/MILT/_Companies/van/PRES/Pics/AV-pres9.jpg",
+  "anyvan-research": "/Volumes/MILT/_Companies/van/PRES/Pics/AV-pres4.jpg",
+  "anyvan-exploration": "/Volumes/MILT/_Companies/van/Van-Wrap/Van-Concept-Manchester-V3.jpg",
+  "george-email": "/Volumes/MILT/_Companies/BigLight/Deliverables/Email/BigLight_Email.jpg",
+  "george-banner": "/Volumes/MILT/_Companies/BigLight/Deliverables/Banners/Web-Banner.png",
+  "george-banner-2": "/Volumes/MILT/_Companies/BigLight/Deliverables/Banners/Web-Banner-2.jpg",
+  "noths-social": "/Volumes/MILT/_Companies/NOTHS-Working/Skinnies/Social_Skins_home.png",
+  "katkin-storyboard": "/Volumes/MILT/_Companies/KatKin/Dom_Kirby_KatKin_Deliverables/YT-Concept-Frames_FINAL/YT-Route3-Storyboard-06.jpg",
+  "addventure-application": "/Volumes/MILT/_Rezolve/Random DT/Addventure/AddVenture-Air.jpg",
+  "huel.mp4": "/Volumes/MILT/_Companies/HUEL/FINALS/Youtube-Final.mp4",
+  "rezolve-motion.mp4": "/Volumes/MILT/_Rezolve/Tower_Blue-Chrome.mp4",
+  "voice-agent.mp4": "/Volumes/MILT/_Rezolve/Voice-Agent-Potential-New.mp4",
+  "george-hero.gif": "/Volumes/MILT/_Companies/BigLight/Deliverables/Email_Gifs/Hero-2.gif",
+  "dominic-kirby-cv.docx": "/Users/milt/Downloads/Dominic-Kirby-CV-2026-ATS-2.docx",
+  "room.webp": {
+    "source": "reference/room-original.jpg",
+    "generated_asset_record": "../skybox-room/result.json",
+    "description": "Existing user panorama, resized to 4096 by 2048 and converted to WebP"
+  }
+}
