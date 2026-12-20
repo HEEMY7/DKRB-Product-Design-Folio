@@ -20,14 +20,14 @@ export function SiteHeader({ canvas }: { canvas: "paper" | "study" }) {
   return (
     <header className="site-header grid16" data-canvas={canvas}>
       <a className="name label" href={`${base}#top`} onClick={close}>
-        Dominic Kirby
+        DOMINIC KIRBY
       </a>
       <nav className="primary-nav" aria-label="Primary">
         <a className="nav-link label" href={`${base}#work`}>
           Work
         </a>
         <a className="nav-link label" href={`${base}#about`}>
-          About
+          ABOUT
         </a>
       </nav>
       <div className="header-actions contents">
