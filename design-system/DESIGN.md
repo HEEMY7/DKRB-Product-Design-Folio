@@ -105,10 +105,10 @@ The design system for this project. Use it for every screen, page and component:
 
 - **Site header**
 - **Site header**
-- **Contact footer**
 - **Site header**
 - **Contact footer**
 - **Site header**
+- **Contact footer**
 
 ## Using it
 

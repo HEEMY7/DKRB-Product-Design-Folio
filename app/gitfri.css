@@ -1,0 +1,84 @@
+/* gitfri-theme: your gitfri styles as a Tailwind theme. gitfri rewrites this file; change the styles in gitfri. */
+@theme {
+  --color-amber: #8a4b00;
+  --color-blue: #23458f;
+  --color-confirm: #f1f6f2;
+  --color-control: #121214b8;
+  --color-dim: #ffffffa6;
+  --color-edge: #e7e7e7;
+  --color-green: #1d6b35;
+  --color-idle: #e1e3e8;
+  --color-inactive: #e8e8ea;
+  --color-input: #dedee2;
+  --color-light: #fffffffa;
+  --color-line: #efefef;
+  --color-missing: #fdecc8;
+  --color-muted: #686868;
+  --color-night: #121214;
+  --color-ok: #dff3e4;
+  --color-rule: #d4d4d4;
+  --color-selected: #2f3033;
+  --color-set: #e3ebfb;
+  --color-stage: #ececf1;
+  --color-study: #ffffff;
+  --color-sub: #6b6d73;
+  --color-ys: #1b1c1f;
+}
+
+@utility type-detail { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 14px; font-weight: 400; line-height: 18px; letter-spacing: 0.42px; }
+@utility type-display { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 43px; font-weight: 300; line-height: 46.01px; }
+@utility type-feature { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 26.88px; font-weight: 400; line-height: 30.91px; letter-spacing: -0.13px; }
+@utility type-label { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 18px; letter-spacing: 0.56px; }
+@utility type-mobile-detail { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 16px; font-weight: 400; line-height: 22.4px; letter-spacing: 0.48px; }
+@utility type-mobile-display { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 31.2px; font-weight: 300; line-height: 33.38px; }
+@utility type-mobile-feature { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 24px; font-weight: 400; line-height: 27.6px; letter-spacing: -0.13px; }
+@utility type-mobile-reading { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 16px; font-weight: 400; line-height: 21.33px; letter-spacing: 0.1px; }
+@utility type-reading { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 18px; font-weight: 400; line-height: 23.99px; letter-spacing: 0.1px; }
+@utility type-ys258-body { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 11.85px; font-weight: 400; line-height: 16px; }
+@utility type-ys258-brand { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 10.82px; font-weight: 600; line-height: 14.61px; }
+@utility type-ys258-button { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 11.85px; font-weight: 500; line-height: 16px; }
+@utility type-ys258-caption { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 9.27px; font-weight: 400; line-height: 12.51px; }
+@utility type-ys258-client { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 10.82px; font-weight: 400; line-height: 14.61px; }
+@utility type-ys258-kicker { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 9.27px; font-weight: 500; line-height: 12.51px; letter-spacing: 0.5562172799999999px; }
+@utility type-ys258-status { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 8.76px; font-weight: 500; line-height: 11.83px; }
+@utility type-ys258-title { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 19.06px; font-weight: 500; line-height: 21.92px; letter-spacing: -0.19055592px; }
+@utility type-ys302-body { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 13.89px; font-weight: 400; line-height: 18.75px; }
+@utility type-ys302-brand { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 12.68px; font-weight: 600; line-height: 17.12px; }
+@utility type-ys302-button { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 13.89px; font-weight: 500; line-height: 18.75px; }
+@utility type-ys302-caption { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 10.87px; font-weight: 400; line-height: 14.67px; }
+@utility type-ys302-client { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 12.68px; font-weight: 400; line-height: 17.12px; }
+@utility type-ys302-kicker { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 10.87px; font-weight: 500; line-height: 14.67px; letter-spacing: 0.65232px; }
+@utility type-ys302-status { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 10.27px; font-weight: 500; line-height: 13.86px; }
+@utility type-ys302-title { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 22.35px; font-weight: 500; line-height: 25.7px; letter-spacing: -0.22347999999999998px; }
+@utility type-ys310-body { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 14.26px; font-weight: 400; line-height: 19.25px; }
+@utility type-ys310-brand { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 13.02px; font-weight: 600; line-height: 17.58px; }
+@utility type-ys310-button { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 14.26px; font-weight: 500; line-height: 19.25px; }
+@utility type-ys310-caption { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 11.16px; font-weight: 400; line-height: 15.07px; }
+@utility type-ys310-client { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 13.02px; font-weight: 400; line-height: 17.58px; }
+@utility type-ys310-kicker { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 11.16px; font-weight: 500; line-height: 15.07px; letter-spacing: 0.6696px; }
+@utility type-ys310-status { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 10.54px; font-weight: 500; line-height: 14.23px; }
+@utility type-ys310-title { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 22.94px; font-weight: 500; line-height: 26.38px; letter-spacing: -0.2294px; }
+@utility type-ys338-body { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 15.54px; font-weight: 400; line-height: 20.98px; }
+@utility type-ys338-brand { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 14.19px; font-weight: 600; line-height: 19.16px; }
+@utility type-ys338-button { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 15.54px; font-weight: 500; line-height: 20.98px; }
+@utility type-ys338-caption { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 12.17px; font-weight: 400; line-height: 16.43px; }
+@utility type-ys338-client { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 14.19px; font-weight: 400; line-height: 19.16px; }
+@utility type-ys338-kicker { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 12.17px; font-weight: 500; line-height: 16.43px; letter-spacing: 0.7299071999999999px; }
+@utility type-ys338-status { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 11.49px; font-weight: 500; line-height: 15.51px; }
+@utility type-ys338-title { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 25.01px; font-weight: 500; line-height: 28.76px; letter-spacing: -0.25006079999999997px; }
+@utility type-ys350-body { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 16.1px; font-weight: 400; line-height: 21.74px; }
+@utility type-ys350-brand { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 14.7px; font-weight: 600; line-height: 19.85px; }
+@utility type-ys350-button { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 16.1px; font-weight: 500; line-height: 21.74px; }
+@utility type-ys350-caption { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 12.6px; font-weight: 400; line-height: 17.01px; }
+@utility type-ys350-client { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 14.7px; font-weight: 400; line-height: 19.85px; }
+@utility type-ys350-kicker { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 12.6px; font-weight: 500; line-height: 17.01px; letter-spacing: 0.756px; }
+@utility type-ys350-status { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 11.9px; font-weight: 500; line-height: 16.07px; }
+@utility type-ys350-title { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 25.9px; font-weight: 500; line-height: 29.78px; letter-spacing: -0.259px; }
+@utility type-ys661-body { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 30.4px; font-weight: 400; line-height: 41.04px; }
+@utility type-ys661-brand { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 27.76px; font-weight: 600; line-height: 37.48px; }
+@utility type-ys661-button { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 30.4px; font-weight: 500; line-height: 41.04px; }
+@utility type-ys661-caption { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 23.79px; font-weight: 400; line-height: 32.12px; }
+@utility type-ys661-client { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 27.76px; font-weight: 400; line-height: 37.48px; }
+@utility type-ys661-kicker { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 23.79px; font-weight: 500; line-height: 32.12px; letter-spacing: 1.4275007999999998px; }
+@utility type-ys661-status { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 22.47px; font-weight: 500; line-height: 30.33px; }
+@utility type-ys661-title { font-family: 'Inter Variable', system-ui, sans-serif; font-size: 48.91px; font-weight: 500; line-height: 56.25px; letter-spacing: -0.48905119999999996px; }
